@@ -19,11 +19,11 @@ If you want us to do it, please let us know via [the crash-utility mailing list]
 To determine which symbols/members are defined in the kernel,
 `kernel_symbol_exists()` function, `MEMBER_EXISTS()` macro, etc. can be used.
 
-- If you add `offset/size/array_length` to each table, they have to be appended
-to the end of the tables.
+- If you add struct members to tables in `global_data.c` i.e. `offset_table`, `size_table` and etc.,
+they have to be appended to the end of the tables.
 
-    This is to avoid breaking previously compiled extension modules.
-Also, please add them to `dump_offset_table()` (in arbitrarily order).
+    This can avoid breaking extension modules previously compiled with old definitions.
+Also, please add them to the corresponding dump functions like `dump_offset_table()` (in arbitrarily order).
 
 - To allocate memory, use `GETBUF/FREEBUF()` usually.
 
