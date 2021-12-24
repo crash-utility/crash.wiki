@@ -27,6 +27,12 @@ Also, please add them to the corresponding dump functions like `dump_offset_tabl
 
 - To allocate memory, use `GETBUF/FREEBUF()` usually.
 
+- To change a gdb file, **add** your patch to the end of the `gdb-<version>.patch`.
+Please do not modify the patches already in the `gdb-<version>.patch`.
+
+    Also, if the gdb file is already patched before adding your patch, you have to add the gdb file
+to the list of the gdb files restored by `tar` in the beginning of `gdb-<version>.patch`.
+
 - We do not care about indents (spaces or tabs) strictly, but adjusting your code to
 surrounding codes is better.
 
