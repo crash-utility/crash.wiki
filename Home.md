@@ -11,6 +11,9 @@ https://crash-utility.github.io/
     Instead, we add them to [crash extension modules page](https://crash-utility.github.io/extensions.html).
 If you want us to do it, please let us know via [the crash-utility mailing list](https://listman.redhat.com/mailman/listinfo/crash-utility).
 
+- Currently we are not very interested in fixing typos in code comments, minor spaces and indents issues,
+minor coding style issues and etc.  Please fix those when you touch the code around them.
+
 ## Writing patches
 
 - Keep backward-compatibility.
