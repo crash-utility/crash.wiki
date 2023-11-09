@@ -9,7 +9,7 @@ https://crash-utility.github.io/
 - We do not accept/put new extension modules into the crash repository.
 
     Instead, we add them to [crash extension modules page](https://crash-utility.github.io/extensions.html).
-If you want us to do it, please let us know via [the crash-utility mailing list](https://listman.redhat.com/mailman/listinfo/crash-utility).
+If you want us to do it, please let us know via [the crash-utility mailing list](https://lists.crash-utility.osci.io/admin/lists/devel.lists.crash-utility.osci.io/).
 
 - Currently we are not very interested in fixing typos in code comments, minor spaces and indents issues,
 minor coding style issues and etc.  Please fix those when you touch the code around them.
@@ -45,7 +45,7 @@ surrounding codes is better.
 
 ## Submitting patches
 
-- Submit your patch to [the crash-utility mailing list](https://listman.redhat.com/mailman/listinfo/crash-utility)
+- Submit your patch to [the crash-utility mailing list](https://lists.crash-utility.osci.io/admin/lists/devel.lists.crash-utility.osci.io/)
 because the list has much more watchers than GitHub.  We usually do not accept Pull Requests from GitHub.
 
     And the list is members-only list, emails posted by non-member will be moderated by admins.
