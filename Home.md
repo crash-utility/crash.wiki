@@ -20,7 +20,9 @@ minor coding style issues and etc.  Please fix those when you touch the code aro
 
     The crash utility has to be able to read vmcores from old kernels.
 To determine which symbols/members are defined in the kernel,
-`kernel_symbol_exists()` function, `MEMBER_EXISTS()` macro, etc. can be used.
+`kernel_symbol_exists()` function, `MEMBER_EXISTS()` macro and etc. can be used.
+It's preferable to avoid using a kernel version to switch behavior if possible,
+because kernel patches can be backported to an old kernel.
 
 - If you add struct members to tables in `global_data.c` i.e. `offset_table`, `size_table` and etc.,
 they have to be appended to the end of the tables.
