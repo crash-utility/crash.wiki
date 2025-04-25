@@ -53,5 +53,5 @@ because the list has much more watchers than GitHub.  We usually do not accept P
     And the list is members-only list, emails posted by non-member will be moderated by admins.
 Please subscribe to the list before posting.
 
-- Your patch needs 2 acks from the maintainers to accept.
+- Your patch needs at least one ack from the maintainers to accept.
 
