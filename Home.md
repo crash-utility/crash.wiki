@@ -48,7 +48,7 @@ surrounding codes is better.
 ## Submitting patches
 
 - Submit your patch to [the crash-utility mailing list](https://lists.crash-utility.osci.io/admin/lists/devel.lists.crash-utility.osci.io/)
-because the list has much more watchers than GitHub.  We usually do not accept Pull Requests from GitHub.
+because the list has much more watchers than GitHub.
 
     And the list is members-only list, emails posted by non-member will be moderated by admins.
 Please subscribe to the list before posting.
